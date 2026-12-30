@@ -1,6 +1,6 @@
 # Demo-Project-Repository
 
-# Files Inculded:
+## Files Inculded:
 
 -PROG7312 POE: This is my solo project in which we were tasked with developing a hypothetical “municipal desktop application” for the Western Cape, in C#, using our choice of GUI framework. 
 
@@ -14,7 +14,7 @@
 
 -PROG6212POE: For this solo project, we had to develop a C# .Net framework GUI desktop application that would facilitate a hypothetical “Contract Monthly Claim System”, that would allow the processing of any claims put forward to a university administrative department by lecturers.
 
-##### Large files split for GitHub LFS limits
+# Large files split for GitHub LFS limits
 The Forex Prediction Study archive (3.4 GB) was split into three parts ≤ 2 GB each:
 
 

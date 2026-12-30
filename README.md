@@ -1,11 +1,5 @@
 # Demo-Project-Repository
 
-
-
-Click the follwoing link to access my project files and repository:
-
-[View Project Repository Folder](https://drive.google.com/drive/folders/1GyrO2qeipzmHwX8NExmfnIyBI-3jyhtz?usp=sharing)
-
 # Files Inculded:
 
 -PROG7312 POE: This is my solo project in which we were tasked with developing a hypothetical “municipal desktop application” for the Western Cape, in C#, using our choice of GUI framework. 
@@ -19,3 +13,15 @@ Click the follwoing link to access my project files and repository:
 -OPSC7311_-POE_Git: This was another group project in which we were tasked on developing a kotlin app that would assist in time management in corporate environments. My group managed to create our “TimeDivers” app, which included a GUI that was developed by me and several time and productivity related features, such as a proposed gamification eature between anonymous teams and task storing and reporting software.
 
 -PROG6212POE: For this solo project, we had to develop a C# .Net framework GUI desktop application that would facilitate a hypothetical “Contract Monthly Claim System”, that would allow the processing of any claims put forward to a university administrative department by lecturers.
+
+##### Large files split for GitHub LFS limits
+The Forex Prediction Study archive (3.4 GB) was split into three parts ≤ 2 GB each:
+
+
+[Data Analysis]Forex Prediction Study-002.zip.partaa
+[Data Analysis]Forex Prediction Study-002.zip.partab
+[Data Analysis]Forex Prediction Study-002.zip.partac
+To reconstruct the original zip after cloning:
+
+'cat "[Data Analysis]Forex Prediction Study-002.zip.part"* > "[Data Analysis]Forex Prediction Study-002.zip" '
+(Works on Linux/macOS/WSL; on Windows PowerShell use Get-Content … -Raw | Set-Content ….)
